@@ -120,6 +120,7 @@
  - [Bump org.apache.maven.plugins:maven-surefire-plugin from 3.5.5 to 3.5.6](https://github.com/premium-minds/pm-webapp-utils/pull/231)
  - [Bump org.apache.maven.plugins:maven-surefire-plugin from 3.5.6 to 3.6.0](https://github.com/premium-minds/pm-webapp-utils/pull/235)
  - [Bump org.apache.maven.plugins:maven-surefire-plugin from 3.6.0 to 3.6.1](https://github.com/premium-minds/pm-webapp-utils/pull/236)
+ - [Bump org.apache.maven.plugins:maven-surefire-plugin from 3.6.1 to 3.7.0](https://github.com/premium-minds/pm-webapp-utils/pull/238)
  - [Bump junit from 4.12 to 4.13](https://github.com/premium-minds/pm-webapp-utils/pull/21)
  - [[Security] Bump junit from 4.13 to 4.13.1](https://github.com/premium-minds/pm-webapp-utils/pull/26)
  - [Bump junit-jupiter-engine from 5.7.0 to 5.7.1](https://github.com/premium-minds/pm-webapp-utils/pull/29)
